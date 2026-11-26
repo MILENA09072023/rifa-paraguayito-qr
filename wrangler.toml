@@ -9,4 +9,4 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "rifa-paraguayito-db"
-database_id = "REEMPLAZAR_CON_EL_ID_DE_D1"
+database_id = "393fb970-6a2a-4f84-aee3-5ee2ec9a67b7"
