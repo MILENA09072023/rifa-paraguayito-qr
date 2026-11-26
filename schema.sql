@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS tickets (
+ id INTEGER PRIMARY KEY AUTOINCREMENT,
+ code TEXT NOT NULL UNIQUE,
+ token TEXT NOT NULL UNIQUE,
+ batch TEXT NOT NULL,
+ seller TEXT,
+ status TEXT NOT NULL DEFAULT 'VALIDO' CHECK(status IN ('VALIDO','VERIFICADO','ANULADO')),
+ created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ verified_at TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_tickets_batch ON tickets(batch);
+CREATE INDEX IF NOT EXISTS idx_tickets_status ON tickets(status);
